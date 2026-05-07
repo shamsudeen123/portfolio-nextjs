@@ -1,5 +1,7 @@
 import useScrollReveal from "../useScrollReveal";
 
+const techStack = ["React JS", "Next.js", "React Native", "Node.js", "Redux"];
+
 const Home = () => {
   const revealRef = useScrollReveal();
   return (
@@ -7,18 +9,23 @@ const Home = () => {
       <div className="container">
         <div className="hero_inner">
           <div className="hero_content">
-            <span className="hero_tagline" data-reveal="down">Senior Software Engineer</span>
-            <h1 className="hero_title" data-reveal="up" data-reveal-delay="1">
+            <div className="hero_available" data-reveal="down">
+              <span className="available_dot"></span>
+              <span>Available for opportunities</span>
+            </div>
+            <span className="hero_tagline" data-reveal="down" data-reveal-delay="1">
+              Senior Software Engineer
+            </span>
+            <h1 className="hero_title" data-reveal="up" data-reveal-delay="2">
               Hi, I&apos;m <span className="name_highlight">Samsudeen SM</span>
               <img className="svg wave_icon" src="img/svg/hi.svg" alt="" />
             </h1>
-            <p className="hero_description" data-reveal="up" data-reveal-delay="2">
-              A Senior Software Engineer based in UAE, specializing in crafting
-              cutting-edge solutions through code. I transform ideas into robust,
-              user-centric software with a passion for technology and a drive
-              for excellence.
+            <p className="hero_description" data-reveal="up" data-reveal-delay="3">
+              A Senior Software Engineer based in UAE, specialising in crafting
+              cutting-edge web and mobile solutions. I transform ideas into robust,
+              user-centric software with a passion for technology and a drive for excellence.
             </p>
-            <div className="hero_buttons" data-reveal="up" data-reveal-delay="3">
+            <div className="hero_buttons" data-reveal="up" data-reveal-delay="4">
               <div className="orido_tm_boxed_button">
                 <a className="anchor" href="#contact">
                   Say Hello{" "}
@@ -32,7 +39,12 @@ const Home = () => {
                 </a>
               </div>
             </div>
-            <div className="orido_tm_follow hero_social" data-reveal="up" data-reveal-delay="4">
+            <div className="hero_tech_stack" data-reveal="up" data-reveal-delay="5">
+              {techStack.map((tech, i) => (
+                <span key={i} className="tech_pill">{tech}</span>
+              ))}
+            </div>
+            <div className="orido_tm_follow hero_social" data-reveal="up" data-reveal-delay="5">
               <span>Follow me:</span>
               <ul>
                 <li>

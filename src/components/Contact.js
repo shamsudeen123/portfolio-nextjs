@@ -27,7 +27,7 @@ const Contact = () => {
               </p>
             </div>
             <div className="orido_tm_boxed_button">
-              <a href="#">
+              <a href="mailto:samsudeen.mohammedkunhi@gmail.com">
                 Say Hello <img className="svg" src="img/svg/send.svg" alt="" />
               </a>
             </div>

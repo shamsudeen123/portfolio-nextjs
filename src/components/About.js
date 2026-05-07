@@ -16,7 +16,7 @@ const About = () => {
           <div className="about_in">
             <div className="about_text_col">
               <p className="about_lead" data-reveal="left" data-reveal-delay="1">
-                Senior Software Engineer with <strong>7 years</strong> of experience building corporate software applications across web and mobile platforms.
+                Senior Software Engineer with <strong>7+ years</strong> of experience building scalable web and mobile applications across corporate and product teams.
               </p>
               <p className="about_body" data-reveal="left" data-reveal-delay="2">
                 Expertise in React JS, Next JS, React Native, and Node JS. With a passion for crafting seamless digital experiences, I am dedicated to translating innovative ideas into efficient, user-friendly software solutions.

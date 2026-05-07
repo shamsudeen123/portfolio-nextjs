@@ -49,6 +49,8 @@ const skills = [
   { name: "Postgres", value: "", icon: "img/svg/postgre.png" },
   { name: "AWS", value: "", icon: "img/svg/aws.png" },
   { name: "Openshift", value: "", icon: "img/svg/openshift.png" },
+  { name: "FastAPI", value: "", icon: "img/svg/fastapi.svg" },
+  { name: "Zustand", value: "", icon: "img/svg/zustand.svg" },
 ];
 
 const experiences = [

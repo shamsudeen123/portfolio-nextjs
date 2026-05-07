@@ -4,39 +4,39 @@ import ServicePopup from "./popup/ServicePopup";
 
 const serviceData = [
   {
-    name: "UI/UX Design",
+    name: "Frontend Development",
     img: "img/service/1.jpg",
     description: [
-      "Orido is a leading web design agency with an award-winning design team that creates innovative, effective websites that capture your brand, improve your conversion rates, and maximize your revenue to help grow your business and achieve your goals.",
-      "In today’s digital world, your website is the first interaction consumers have with your business. That's why almost 95 percent of a user’s first impression relates to web design. It’s also why web design services can have an immense impact on your company’s bottom line.",
-      "That’s why more companies are not only reevaluating their website’s design but also partnering with Orido, the web design agency that’s driven more than $2.4 billion in revenue for its clients. With over 50 web design awards under our belt, we're confident we can design a custom website that drives sales for your unique business.",
+      "Building high-performance, pixel-perfect web applications using React.js and Next.js. I craft responsive, accessible, and SEO-friendly interfaces that deliver exceptional user experiences across all devices and screen sizes.",
+      "With 7+ years in the React ecosystem, I specialise in component architecture, state management with Redux and Redux Toolkit, performance optimisation, and seamless REST API integration. Every project is built with maintainability and scalability in mind.",
+      "From complex fintech dashboards to eCommerce platforms and hospital management systems, I have delivered production-ready web applications across multiple industries — always focusing on clean code, fast load times, and smooth interactions.",
     ],
   },
   {
-    name: "User Research",
+    name: "Mobile Development",
     img: "img/service/2.jpg",
     description: [
-      "Orido is a leading web design agency with an award-winning design team that creates innovative, effective websites that capture your brand, improve your conversion rates, and maximize your revenue to help grow your business and achieve your goals.",
-      "In today’s digital world, your website is the first interaction consumers have with your business. That's why almost 95 percent of a user’s first impression relates to web design. It’s also why web design services can have an immense impact on your company’s bottom line.",
-      "That’s why more companies are not only reevaluating their website’s design but also partnering with Orido, the web design agency that’s driven more than $2.4 billion in revenue for its clients. With over 50 web design awards under our belt, we're confident we can design a custom website that drives sales for your unique business.",
+      "Developing cross-platform mobile applications using React Native that deliver a native-like experience on both iOS and Android from a single codebase — reducing cost without compromising quality.",
+      "My React Native expertise covers navigation, push notifications, offline support, device APIs, and smooth animations. I follow platform-specific design guidelines to ensure each app feels natural on its target platform while sharing maximum logic across platforms.",
+      "I have shipped real-world React Native apps used in production — including a hospital student rotation management system with assessment tools, feedback flows, and analytics charts — proving I can handle complex mobile product requirements end to end.",
     ],
   },
   {
-    name: "UI Animation",
+    name: "UI Implementation",
     img: "img/service/3.jpg",
     description: [
-      "Orido is a leading web design agency with an award-winning design team that creates innovative, effective websites that capture your brand, improve your conversion rates, and maximize your revenue to help grow your business and achieve your goals.",
-      "In today’s digital world, your website is the first interaction consumers have with your business. That's why almost 95 percent of a user’s first impression relates to web design. It’s also why web design services can have an immense impact on your company’s bottom line.",
-      "That’s why more companies are not only reevaluating their website’s design but also partnering with Orido, the web design agency that’s driven more than $2.4 billion in revenue for its clients. With over 50 web design awards under our belt, we're confident we can design a custom website that drives sales for your unique business.",
+      "Transforming Figma designs and wireframes into fully functional, interactive interfaces with precision. I implement complex UI components with smooth animations, micro-interactions, and thoughtful details using Material UI and custom CSS.",
+      "I work closely with design teams to ensure every pixel is faithfully reproduced — from typography and spacing systems to colour tokens and dark mode support. I build reusable, well-typed component libraries that scale cleanly across large applications.",
+      "My UI implementation approach prioritises accessibility (WCAG compliance), responsive layouts, cross-browser compatibility, and performance-optimised assets — ensuring your product looks and works great for every user on every device.",
     ],
   },
   {
-    name: "Product Design",
+    name: "Full Stack Integration",
     img: "img/service/4.jpg",
     description: [
-      "Orido is a leading web design agency with an award-winning design team that creates innovative, effective websites that capture your brand, improve your conversion rates, and maximize your revenue to help grow your business and achieve your goals.",
-      "In today’s digital world, your website is the first interaction consumers have with your business. That's why almost 95 percent of a user’s first impression relates to web design. It’s also why web design services can have an immense impact on your company’s bottom line.",
-      "That’s why more companies are not only reevaluating their website’s design but also partnering with Orido, the web design agency that’s driven more than $2.4 billion in revenue for its clients. With over 50 web design awards under our belt, we're confident we can design a custom website that drives sales for your unique business.",
+      "Building end-to-end features that connect polished frontend interfaces with robust backend APIs. I develop RESTful APIs using Node.js and Express.js and wire them up to databases including MongoDB, MySQL, and PostgreSQL.",
+      "With experience across the full stack, I understand the complete request lifecycle — from UI interactions to database queries. This lets me design efficient data flows, optimise API performance, and debug issues across the entire system rather than just one layer.",
+      "I have also deployed and maintained applications on AWS and OpenShift, setting up environments and monitoring to keep production systems stable and reliable. I bring a frontend perspective to every backend decision, always thinking about how data shapes the user experience.",
     ],
   },
 ];

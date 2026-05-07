@@ -10,7 +10,7 @@ const CopyRight = () => {
             <div className="copy">
               <p>
                 © {new Date().getFullYear()} by{" "}
-                <a href="https://themeforest.net/user/codeefly" target="_blank">
+                <a href="https://www.linkedin.com/in/samsudeen-sm-9b73a7183/" target="_blank" rel="noopener noreferrer">
                   Samsudeen SM.
                 </a>{" "}
                 All Rights Reserved
