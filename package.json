@@ -1,5 +1,5 @@
 {
-  "name": "orido-react",
+  "name": "samsudeen-portfolio",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -7,21 +7,19 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "export": "next export"
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "autoprefixer": "^10.4.16",
     "next": "^14.2.29",
-    "postcss": "^8.4.31",
     "react": "18.2.0",
-    "react-countup": "^6.3.0",
-    "react-dom": "18.2.0",
-    "react-visibility-sensor": "^5.1.1",
-    "swiper": "^8.3.0",
-    "tailwindcss": "^3.3.5"
+    "react-dom": "18.2.0"
   },
   "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
     "eslint": "8.19.0",
-    "eslint-config-next": "^14.2.29"
+    "eslint-config-next": "^14.2.29",
+    "typescript": "^5.9.3"
   }
 }
