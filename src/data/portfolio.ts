@@ -51,6 +51,9 @@ export const profile = {
   tagline:
     "7+ years building secure, high-performance FinTech, Trading and AI-powered platforms with React, Next.js, Node.js and LLMs.",
   email: "samsudeen.mohammedkunhi@gmail.com",
+  /** `phone` is dialled when tapped; `phoneDisplay` is what visitors see. */
+  phone: "+971545695979",
+  phoneDisplay: "+971 54 569 5979",
   resume: "img/cv/SAMSUDEEN_SM_10_09_2026.pdf",
   photo: "img/hero/1.jpg",
   linkedin: "https://www.linkedin.com/in/skmohd",
@@ -302,6 +305,23 @@ const BENESYS: ProjectDetails = {
     "Secure user authentication and role-based access control.",
     "Comprehensive reporting and analytics features for tracking employee learning activities."]
 }
+const AI_DMS: ProjectDetails = {
+    projectName: "AI Document Management System (DMS)",
+    description: "Built an AI-powered Document Management System for a FinTech lender handling loan and credit card applications. Customers and branch staff upload documents such as identity proofs, salary certificates, bank statements and trade licences, and the system automatically classifies each one, extracts the key fields with OCR and LLMs, and checks them against the application data. Mismatches, missing documents and expired IDs are flagged before the case reaches a credit officer. Officers can search across a customer's documents in plain language and get a summary of the case with links back to the source pages. Low-confidence extractions go to a maker-checker review queue, sensitive data is masked, and every action is recorded in an audit trail for compliance.",
+    frontend: "React JS, TypeScript, Redux Toolkit, Material UI",
+    backend: "Node JS, FastAPI, Kafka",
+    database: "PostgreSQL, Vector DB, Redis",
+    authentication: "JWT",
+    aiStack: "LangChain, RAG, OCR, OpenAI, Claude, Vector DB",
+    src: "img/service/ai-dms.svg",
+    deliverables: ["Automatic classification of loan and credit card documents",
+    "OCR and LLM extraction of key fields with confidence scores",
+    "Validation of extracted data against the application, with mismatch alerts",
+    "Plain-language document search and case summaries with source links",
+    "Maker-checker review queue for low-confidence results",
+    "PII masking and a full audit trail for compliance"]
+}
+
 const RAG_ASSISTANT: ProjectDetails = {
     projectName: "RAG Knowledge Assistant",
     description: "Built a retrieval-augmented chat assistant that lets teams ask questions over internal policy, process and product documents in plain language. Documents are ingested, chunked and embedded into a vector database, then retrieved with hybrid search and re-ranking so answers stay grounded in the source material. Responses are streamed to the UI with citations linking back to the exact passages used. Added conversation memory, role-based access so users only retrieve documents they are allowed to see, and guardrails that make the assistant decline when the sources do not contain an answer. Set up an evaluation suite to track answer faithfulness and retrieval quality on every change.",
@@ -339,6 +359,15 @@ const AGENT_PLATFORM: ProjectDetails = {
    -------------------------------------------------------------------------- */
 
 export const projects: Project[] = [
+  {
+    title: "AI Document Management System",
+    summary:
+      "Loan and credit card applications were slowed by manual document checks → AI that classifies, extracts and validates documents before they reach a credit officer.",
+    categories: ["AI", "Full Stack"],
+    tags: ["LangChain", "RAG", "OCR", "FastAPI", "React JS"],
+    image: { src: "img/service/ai-dms.svg", width: 96, height: 96 },
+    details: AI_DMS,
+  },
   {
     title: "RAG Knowledge Assistant",
     summary:

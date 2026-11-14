@@ -21,6 +21,7 @@ const jsonLd = {
   jobTitle: profile.title,
   url: siteUrl,
   email: `mailto:${profile.email}`,
+  telephone: profile.phone,
   address: { "@type": "PostalAddress", addressLocality: "Dubai", addressCountry: "AE" },
   sameAs: [profile.linkedin, profile.github],
 };
