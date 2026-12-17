@@ -45,23 +45,33 @@ export const siteUrl = "https://shamsudeen123.github.io/portfolio-nextjs";
 export const profile = {
   name: "Samsudeen SM",
   initials: "SM",
-  title: "Senior Software Engineer · Full Stack & Gen AI",
+  title: "Senior AI Full Stack Engineer",
+  /** Cycled by the typing effect in the hero. */
+  roles: ["Senior AI Full Stack Engineer", "AI Engineer", "Forward Deployed Engineer", "LLM & Agent Systems Builder"],
   location: "Dubai, UAE",
-  status: "Available for opportunities",
+  status: "Open to Senior AI Engineer roles",
+  openTo: ["Senior AI Full Stack Engineer", "AI Engineer", "Forward Deployed Engineer"],
   tagline:
-    "7+ years building secure, high-performance FinTech, Trading and AI-powered platforms with React, Next.js, Node.js and LLMs.",
+    "I turn LLMs into production systems — RAG pipelines, multi-agent workflows and the full-stack products around them — for regulated FinTech and Trading platforms. 7+ years shipping end to end, working directly with the people who use the software.",
   email: "samsudeen.mohammedkunhi@gmail.com",
   /** `phone` is dialled when tapped; `phoneDisplay` is what visitors see. */
   phone: "+971545695979",
   phoneDisplay: "+971 54 569 5979",
-  resume: "img/cv/SAMSUDEEN_SM_10_09_2026.pdf",
+  resume: "img/cv/Samsudeen_SM_Resume_AI_Full_Stack_Engineer.pdf",
   photo: "img/hero/1.jpg",
   linkedin: "https://www.linkedin.com/in/skmohd",
   github: "https://github.com/shamsudeen123",
 };
 
+/** Stack shown in the scrolling strip under the hero. */
+export const marqueeSkills = [
+  "LangGraph", "LangChain", "RAG", "Claude", "OpenAI", "MCP Integration", "React.js", "Next.js", "TypeScript",
+  "Node.js", "FastAPI", "Python", "Kafka", "PostgreSQL", "AWS", "Azure", "Docker", "Kubernetes",
+];
+
 export const navLinks = [
   { id: "about", label: "About" },
+  { id: "focus", label: "Focus" },
   { id: "skills", label: "Skills" },
   { id: "experience", label: "Experience" },
   { id: "projects", label: "Projects" },
@@ -70,19 +80,54 @@ export const navLinks = [
 
 export const stats = [
   { value: "7+", label: "Years Experience" },
+  { value: "4", label: "AI Products Built" },
+  { value: "20+", label: "Web & Mobile Apps Shipped" },
   { value: "5K+", label: "Trading Clients Onboarded" },
-  { value: "10K+", label: "App Downloads" },
   { value: "90%+", label: "Test Coverage" },
 ];
 
 export const about = {
   paragraphs: [
-    "I drive digital transformation across FinTech, Healthcare, E-commerce and Trading, leading enterprise web and mobile applications built with React, Next.js and React Native.",
-    "On the backend I design scalable microservices with Node.js and FastAPI, and I build AI solutions with LLMs, LangChain, LangGraph, RAG and AI Agents. Along the way I mentor engineers and drive architecture decisions.",
+    "I'm a Senior Software Engineer at Emirates NBD, focused on AI. I build LLM-powered products end to end: React and Next.js interfaces, Node.js and FastAPI services, and the RAG pipelines and agent workflows behind them.",
+    "I'm most useful where the problem is still fuzzy. I sit with the business, work out what actually needs automating, ship a working version quickly, then harden it with evaluation, guardrails, audit trails and tests. Across FinTech, Healthcare, E-commerce and Trading, I've led teams, mentored engineers and made the architecture calls.",
   ],
 };
 
+export interface FocusArea {
+  title: string;
+  icon: "brain" | "layers" | "handshake";
+  text: string;
+  points: string[];
+}
+
+export const focusAreas: FocusArea[] = [
+  {
+    title: "AI Engineering",
+    icon: "brain",
+    text: "LLM applications that survive contact with production and compliance.",
+    points: ["RAG with hybrid search, re-ranking and citations", "LangGraph agents with MCP tools and human approval", "Evaluation suites for faithfulness and retrieval quality", "OCR + LLM extraction with confidence scoring"],
+  },
+  {
+    title: "Full Stack Engineering",
+    icon: "layers",
+    text: "The whole product, not just the model call.",
+    points: ["React, Next.js and TypeScript front ends", "Node.js and FastAPI microservices with Kafka and Redis", "Streaming UIs, role-based access and audit trails", "Playwright E2E with 90%+ coverage"],
+  },
+  {
+    title: "Forward Deployed",
+    icon: "handshake",
+    text: "Close to the customer, accountable for the outcome.",
+    points: ["Discovery with stakeholders and end users", "Fast prototype-to-production iteration", "Integration with banking, payment and trading systems", "Direct client work and release ownership"],
+  },
+];
+
 export const skillGroups: { title: string; skills: string[] }[] = [
+  {
+    title: "AI & LLM Engineering",
+    skills: [
+      "LangChain", "LangGraph", "RAG", "AI Agents", "MCP Integration", "OpenAI", "Claude", "Groq", "Vector DB", "OCR", "Evals",
+    ],
+  },
   {
     title: "Frontend",
     skills: [
@@ -95,14 +140,8 @@ export const skillGroups: { title: string; skills: string[] }[] = [
     skills: ["Node.js", "Express.js", "NestJS", "FastAPI", "Microservices", "Kafka", "Redis"],
   },
   {
-    title: "AI & Gen AI",
-    skills: [
-      "LangChain", "LangGraph", "RAG", "AI Agents", "MCP Integration", "OpenAI", "Claude", "Groq", "Vector DB",
-    ],
-  },
-  {
     title: "Cloud & DevOps",
-    skills: ["AWS", "Docker", "Kubernetes", "OpenShift", "Jenkins", "GitHub Actions", "Grafana", "CI/CD"],
+    skills: ["AWS", "Azure", "Docker", "Kubernetes", "OpenShift", "Jenkins", "GitHub Actions", "Grafana", "CI/CD"],
   },
   { title: "Databases", skills: ["PostgreSQL", "MySQL", "MongoDB"] },
   { title: "Testing", skills: ["Playwright", "Jest", "Vitest"] },
@@ -117,10 +156,10 @@ export const experiences: Experience[] = [
     location: "Dubai, UAE",
     current: true,
     bullets: [
-      "Led frontend for enterprise Risk, Compliance and Payments platforms using React.",
+      "Building AI solutions with LangChain and RAG on Node.js and FastAPI microservices for the bank's Risk, Compliance and Payments platforms.",
+      "Led the React front end for those enterprise platforms.",
       "Built the Bawaba integration layer bridging SWIFT and the Payment Hub.",
-      "Developed Node.js & FastAPI microservices with AI solutions using LangChain and RAG.",
-      "Playwright E2E automation with 90%+ test coverage, faster release cycles.",
+      "Shortened release cycles with Playwright E2E automation at 90%+ test coverage.",
     ],
     tags: ["React", "Node.js", "FastAPI", "LangChain", "RAG", "Playwright"],
   },
@@ -174,11 +213,11 @@ export const education = {
 };
 
 export const contact = {
-  heading: "Let's build something together",
-  text: "Let's embark on this journey together, where your objectives become our mission, and our collaborative efforts pave the way for your business triumph.",
+  heading: "Hiring for AI or full-stack? Let's talk.",
+  text: "I'm open to Senior AI Full Stack, AI Engineer and Forward Deployed Engineer roles. Send a note, call, or grab my resume.",
 };
 
-export const projectFilters: ("All" | ProjectCategory)[] = ["All", "Frontend", "Full Stack", "Mobile", "AI"];
+export const projectFilters: ("All" | ProjectCategory)[] = ["All", "AI", "Full Stack", "Frontend", "Mobile"];
 
 /* --------------------------------------------------------------------------
    Project write-ups (shown in the project details dialog)

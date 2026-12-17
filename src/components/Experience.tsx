@@ -3,7 +3,7 @@ import { MapPin } from "./Icons";
 import Section from "./Section";
 
 const Experience = () => (
-  <Section id="experience" title="Experience">
+  <Section id="experience" title="Experience" eyebrow="04 / Track record">
     <ol className="timeline">
       {experiences.map((x) => (
         <li key={x.company} className={`timeline__item ${x.current ? "is-current" : ""}`} data-reveal>

@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { contact, profile } from "../data/portfolio";
 import useScrollReveal from "../hooks/useScrollReveal";
-import { Check, Copy, LinkedIn, Mail, Phone } from "./Icons";
+import { Check, Copy, Download, LinkedIn, Mail, Phone } from "./Icons";
 
 const Contact = () => {
   const ref = useScrollReveal<HTMLElement>();
@@ -24,7 +24,10 @@ const Contact = () => {
           <h2 className="cta__title" id="contact-title">{contact.heading}</h2>
           <p className="cta__text">{contact.text}</p>
           <div className="cta__actions">
-            <a className="btn btn--primary" href={`mailto:${profile.email}`}>
+            <a className="btn btn--primary" href={profile.resume} download>
+              <Download /> Download Resume
+            </a>
+            <a className="btn btn--secondary" href={`mailto:${profile.email}`}>
               <Mail /> Email Me
             </a>
             <a className="btn btn--secondary" href={`tel:${profile.phone}`} aria-label={`Call ${profile.phoneDisplay}`}>
