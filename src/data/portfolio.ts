@@ -137,15 +137,15 @@ export const skillGroups: { title: string; skills: string[] }[] = [
   },
   {
     title: "Backend",
-    skills: ["Node.js", "Express.js", "NestJS", "FastAPI", "Microservices", "Kafka", "Redis"],
+    skills: ["Node.js", "Express.js", "FastAPI", "Spring Boot", "Microservices", "Kafka", "Redis"],
   },
   {
     title: "Cloud & DevOps",
     skills: ["AWS", "Azure", "Docker", "Kubernetes", "OpenShift", "Jenkins", "GitHub Actions", "Grafana", "CI/CD"],
   },
-  { title: "Databases", skills: ["PostgreSQL", "MySQL", "MongoDB"] },
+  { title: "Databases", skills: ["PostgreSQL", "MySQL", "MongoDB", "Oracle DB"] },
   { title: "Testing", skills: ["Playwright", "Jest", "Vitest"] },
-  { title: "Languages", skills: ["TypeScript", "JavaScript", "Python"] },
+  { title: "Languages", skills: ["TypeScript", "JavaScript", "Python", "Java"] },
 ];
 
 export const experiences: Experience[] = [
